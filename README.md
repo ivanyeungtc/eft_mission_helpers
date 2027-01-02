@@ -51,6 +51,7 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 - Accepted and finished quests from the game's logs.
 - Sub-tasks when you open a quest on the Tasks tab, or when the game shows "Subtask completed". Each automatic tick from that message can be undone.
 - Story progress when a chapter is open on the Story tab.
+- Hideout levels when you open the hideout in the game and scroll along its bottom bar once.
 - The page changes to *Stash* or *In raid* as you play. This can be switched off in Setup.
 
 ### Play with friends
