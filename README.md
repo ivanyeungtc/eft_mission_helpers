@@ -38,6 +38,8 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 ### Stash
 - Scroll through your stash once and it is remembered. Open a case once and its contents are added. Sold items drop out.
 - The numbers come from the scan. Nothing to count by hand.
+- Items are shown as picture tiles, grouped by who buys them or why you need them. Click one for details and where it lies.
+- Items marked for the hideout, with the bright frame, are recognised too.
 - Says what to keep, what to sell and where. Storage cases are never marked for sale.
 
 ### Planning
