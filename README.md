@@ -17,7 +17,7 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 ## Features
 
 ### In raid
-- **Map with your position.** Updates each time you press the game's screenshot key. You can also press *Set my spot* and click the map.
+- **Map with your position.** Updates each time you press the game's screenshot key.
 - **Floors.** Inside a building the map switches to the level you are on. Woods, Lighthouse, The Labyrinth and Terminal have no floor plans.
 - **Quest and story stops.** Accepted quests are numbered in a sensible order from where you stand, one number per quest, with 2.1, 2.2 for its steps. Optional steps are left out.
 - **Pick something up first.** Quests that need an item from another map are kept apart until you have it.
@@ -26,7 +26,7 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 - **Raid time.** Press O once and the page keeps counting down.
 - **When to leave.** Works out when to go, from the time left, your position and the closest usable exit, with an optional sound. Pace and spare minutes can be changed.
 - **High value loot, possible bosses and locked doors** as map layers. Bosses are known spawn places with their chance, not live positions.
-- **Keep on top.** A small window with the map, time and loot that stays over other windows.
+- **Keep on top**, on the corner of the map. A small window with the map, time and loot that stays over other windows.
 
 ### Loot
 - Shows the value of everything in the container you are searching, best first, with the better of flea market and trader price.
