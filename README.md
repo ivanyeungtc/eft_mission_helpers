@@ -68,6 +68,7 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 - Your stash, quests and settings stay in your browser. Nothing is uploaded. With friends, your name, map, position and marks go to them.
 - It asks tarkov.dev for prices, pictures and maps, tarkov-market.com if you add a key, and the wiki for quest photos.
 - There is no enemy detection of any kind.
+- The page uses the Barlow typefaces by The Barlow Project Authors, under the SIL Open Font License 1.1.
 - This is a fan project. Battlestate Games has not approved it and is not connected to it. Use it at your own risk.
 
 ## Known limits
