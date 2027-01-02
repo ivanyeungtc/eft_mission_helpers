@@ -31,6 +31,7 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 ### Loot
 - Shows the value of everything in the container you are searching, best first, with the better of flea market and trader price.
 - Compares it with your backpack and says what to swap out.
+- Opens by itself only in a raid, never while you are in your stash.
 - Marks items you need for quests, the hideout, crafts or Kappa.
 - Optional chime when something valuable comes into view.
 
