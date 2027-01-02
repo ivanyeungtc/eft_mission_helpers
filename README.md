@@ -46,8 +46,9 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 - **Next raid** picks the map where your quests overlap most and lists what to pack, such as markers and jammers.
 - **Quests**, separated by trader, with search, filters and wiki links.
 - **Story** chapters with their current objectives.
-- **Hideout** and **Crafts** (search and sort by every column).
-- **Kappa and Lightkeeper**: which Collector items are still missing and where the ones you have lie, which quests Collector still needs, and every quest on the way to Lightkeeper and from him.
+- **Hideout**: station levels and what each upgrade needs.
+- **Crafts**: pictures of every item, the cheapest place to buy each part (flea market or trader), what the parts cost, what the result sells for after the flea fee, and the profit. Search, and sort by every column.
+- **Kappa and Lightkeeper** (on the Quests page): which Collector items are still missing and where the ones you have lie, which quests Collector still needs, and every quest on the way to Lightkeeper and from him.
 
 ### Filled in by itself
 - Mode and side from the Gear screen, level from the Overall screen.
