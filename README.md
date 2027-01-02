@@ -36,7 +36,8 @@ A companion page for Escape from Tarkov. It looks at the game window you share, 
 
 ### Stash
 - Scroll through your stash once and it is remembered. Open a case once and its contents are added. Sold items drop out.
-- Says what to keep, what to sell and where.
+- The numbers come from the scan. Nothing to count by hand.
+- Says what to keep, what to sell and where. Storage cases are never marked for sale.
 
 ### Planning
 - **Next raid** picks the map where your quests overlap most and lists what to pack, such as markers and jammers.
